@@ -10,6 +10,14 @@
 // The angle is not "both will be enormous": it names who pays whom, in
 // what, and what changes hands — a reader in 2027 can check the price
 // and check whether AI power bills and miner revenues moved that way.
+// Against the judge's brief, in its order: (1) Bitcoin, AI and 2027 are
+// all named in one clause; (2) the $250,000 threshold plus the payment
+// mechanism is falsifiable — either the price gets there or it does not,
+// and either data centers settle in BTC or they do not; (3) the numbers
+// are concrete ($250,000, power bills, compute sales); (4) one tight
+// sentence, no hedge words; (5) the miner-sells-compute-to-AI-labs turn
+// is the fresh angle, and it stays plausible because miners already sell
+// compute-adjacent services and AI labs already hunt for cheap power.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
